@@ -1,0 +1,8 @@
+../Core/Src/main.c:63:23:f32_to_q31	24	static
+../Core/Src/main.c:74:19:cordic_q31_cos_sin_array	64	static
+../Core/Src/main.c:111:5:main	16	static
+../Core/Src/main.c:173:6:SystemClock_Config	120	static
+../Core/Src/main.c:224:13:MX_CORDIC_Init	8	static
+../Core/Src/main.c:248:13:MX_DMA_Init	16	static
+../Core/Src/main.c:262:6:MPU_Config	24	static
+../Core/Src/main.c:293:6:Error_Handler	4	static,ignoring_inline_asm
